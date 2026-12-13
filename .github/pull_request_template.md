@@ -1,15 +1,3 @@
-## Summary
-
-## Card
-
-[title](https://taylorantoniohardin.atlassian.net/browse/HVD-)
-
-## Acceptance Criteria
-
-## Deviations from the Card
-
-## Needs You
-
 ## Pre-Merge Checklist
 
 If any of these checks are missing, please provide an explanation.
